@@ -200,19 +200,16 @@ body {
 }
 
 .basketball-video {
-    padding: 65px 5%;
-    text-align: center;
-    background-color: #1f1f1f;
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
 
-.basketball-video iframe,
-.basketball-video video {
-    display: block;
+.basketball-video iframe {
     width: 90%;
     max-width: 1000px;
     aspect-ratio: 16 / 9;
     height: auto;
-    margin: 25px auto 0;
     border: none;
 }
 
