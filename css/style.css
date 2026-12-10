@@ -997,3 +997,48 @@ body {
         padding: 50px 7%;
     }
 }
+
+
+.basketball-video {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100%;
+    padding: 50px 8%;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #151515;
+}
+
+.basketball-video .section-title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.basketball-video .section-description {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.basketball-video .video-container {
+    width: 75%;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.basketball-video .video-container iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+}
+
+@media (max-width: 600px) {
+    .basketball-video .video-container {
+        width: 100%;
+    }
+}
