@@ -84,6 +84,7 @@ body {
 
 /* HOME PAGE */
 
+
 .welcome-section {
     min-height: 600px;
     display: flex;
@@ -200,18 +201,42 @@ body {
 }
 
 .basketball-video {
-    display: flex;
-    justify-content: center;
+    display: block;
     width: 100%;
-    margin: 25px auto;
+    padding: 50px 8%;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #151515;
 }
 
-.basketball-video iframe {
+.basketball-video .section-title {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.basketball-video .section-description {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.video-container {
     width: 75%;
-    max-width: 800px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.video-container iframe {
+    display: block;
+    width: 100%;
     aspect-ratio: 16 / 9;
     height: auto;
     border: none;
+}
+
+@media (max-width: 600px) {
+    .video-container {
+        width: 100%;
+    }
 }
 
 /* NEWS PAGE */
